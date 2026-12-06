@@ -18,3 +18,5 @@ router.post('/logout', verify, logout);
 
 // 4. getMe
 router.get('/getme', verify, getMe);
+
+export default router;

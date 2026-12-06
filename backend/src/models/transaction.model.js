@@ -11,10 +11,12 @@ const TransactionSchema = new mongoose.Schema({
         required : true
     },
     transactionType : {
+        type : String,
         enum : ['INCOME', 'EXPENSE'],
         required : true,
     },
     category : {
+        type : String,
         enum : ['Food','Rent','Travel','Shopping','Bills','Salary', 'Freelance', 'Others'],
         required : true
     },
@@ -24,7 +26,7 @@ const TransactionSchema = new mongoose.Schema({
     date : {
         type : Date,
         required : true,
-        default : new Date.now()
+        default : Date.now
     },
     userId : {
         type : mongoose.Schema.Types.ObjectId,
